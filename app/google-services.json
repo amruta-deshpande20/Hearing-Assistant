@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "306060850141",
+    "project_id": "hearing-assistant-d4329",
+    "storage_bucket": "hearing-assistant-d4329.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306060850141:android:8c21a6dbbf3e313a253c34",
+        "android_client_info": {
+          "package_name": "com.nikita.solution"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "306060850141-ieph5p8hhcj5l3bhqdsgq6trdo8hs8dr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nikita.solution",
+            "certificate_hash": "272f4b1875e995312fa95ef432bb112ed4aa3bb2"
+          }
+        },
+        {
+          "client_id": "306060850141-u1jja308btd5hou3n8ud6v25insrpiq3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8w_m70P4L_0c11ntCCOXqduLiVIUBbxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "306060850141-u1jja308btd5hou3n8ud6v25insrpiq3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
